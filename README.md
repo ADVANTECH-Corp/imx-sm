@@ -20,8 +20,8 @@ This repository carries Advantech i.MX System Manager release branches.
 
 | NXP tag | Advantech branch |
 | --- | --- |
-| `lf-6.18.37-2.1.0` | `lf-6.18.37-2.1.0-imx952-aom2521a1` |
-| `lf-6.18.20-2.0.0` | `lf-6.18.20-2.0.0-imx952-aom2521a1` |
+| `lf-6.18.37-2.1.0` | `lf-6.18.37-2.1.0-imx952-aom2522a1` |
+| `lf-6.18.20-2.0.0` | `lf-6.18.20-2.0.0-imx952-aom2522a1` |
 
 ## Release branch SOP
 
